@@ -1,51 +1,18 @@
-# Hi, I'm Conrado Guzman 👋
+# Conrado Guzman
 
-### Technology Operations | Incident & Problem Management | Production Support
+**VP, Technology Operations | Incident & Problem Management | Production Reliability**
 
-I'm a technology operations professional with over 15 years of experience supporting enterprise applications, coordinating incident response, and improving production service reliability.
+I have 15+ years of experience supporting enterprise applications and improving service reliability in financial technology. As an incident response team lead, I’ve coordinated engineers and support teams during major production incidents and communicated business impact and recovery progress to senior leadership.
 
-My background combines hands-on technical troubleshooting with cross-functional team leadership, root cause analysis, and communication with senior stakeholders.
+My problem management work includes investigating root causes, identifying recurring incidents, and tracking corrective actions to reduce repeat disruptions. I’ve supported fraud identification technologies and enterprise payments and apply ITIL practices across incident and problem management.
 
-I hold a **B.S. in Computer Science** from Florida Atlantic University and have experience across financial technology, enterprise application support, and IT service management.
+## Areas of expertise
 
-## 🔧 Technical Skills
+- **Incident leadership** — Major incident coordination, service restoration, and executive communications
+- **Problem management** — Root cause analysis, recurring incident trends, and corrective action tracking
+- **Production support** — Enterprise application troubleshooting, operational reporting, and service availability
+- **Tools** — BMC Remedy, Splunk, Datadog, Jira, and Confluence
 
-- **Technology Operations:** Incident management, problem management, production support, root cause analysis
-- **IT Service Management:** ITIL practices, BMC Remedy, incident and problem documentation
-- **Operational Analysis:** Recurring incident trends, corrective action tracking, service reliability metrics
-- **Troubleshooting:** Application logs, technical investigations, issue triage, testing
-- **Leadership:** Incident response coordination, cross-functional collaboration, stakeholder communication
+I hold a B.S. in Computer Science from Florida Atlantic University.
 
-## 💼 Professional Background
-
-**Bank of America — Senior Problem Management Analyst**
-
-Supporting enterprise problem management through root cause investigations, recurring incident analysis, corrective action tracking, and collaboration across technical teams.
-
-**Bank of America — Incident Management Team Lead**
-
-Led incident response coordination, supported team operations, and communicated production issues and restoration progress to senior leadership.
-
-**Fiserv — Senior Certification Analyst**
-
-Worked on technical certification, testing, payment technology implementations, and production support.
-
-## 🚀 Areas of Interest
-
-- Production reliability and operational improvement
-- Operational reporting and service reliability improvement
-- Incident and problem management processes
-- Data analysis and troubleshooting
-- AI evaluation and emerging technology applications
-
-## 📂 Projects
-
-I'm developing a collection of practical resources focused on incident and problem management, operational reporting, and service reliability.
-
-Future projects will be featured here as they become available.
-
-## 📫 Connect
-
-**Email:** conradoguzman@outlook.com
-
-Open to connecting with technology professionals and discussing opportunities in enterprise technology operations, production support, and technical leadership.
+[Connect on LinkedIn](https://www.linkedin.com/in/conradoguzman/)
